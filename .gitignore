@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+retinaai_history.db
+.streamlit/secrets.toml
+.DS_Store
